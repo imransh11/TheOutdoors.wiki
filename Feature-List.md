@@ -1,2 +1,2 @@
 #Feature List
-Welcome to the TheOutdoors wiki!
+*Welcome to the TheOutdoors wiki!
