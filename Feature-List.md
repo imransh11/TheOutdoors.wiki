@@ -23,6 +23,7 @@ Welcome to the TheOutdoors wiki!
 ### Methods: 
  * Logged In Users can create more than one WishList (POST).
     > User 1 creates wishList for places where they want to hike.
+
     > User 1 creates another wishList for muesems they wish to visit.
  * Logged In User can Delete their WishLists (DELETE).
  * Logged In User can add places to their WishList (? PUT? -not sure).
