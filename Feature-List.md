@@ -45,8 +45,7 @@ Welcome to the TheOutdoors wiki!
 ### Methods: 
  * A Biograpy page is a detail page about the User
    > the outdoor activities they are intrested in.
-
-   > the activities they have been part of. they can have adivce for other User. 
+ 
  * Logged In User can view their Bio page.
  * Logged In User can Update their Bio Page.
  * Logged In User can have list of activities
