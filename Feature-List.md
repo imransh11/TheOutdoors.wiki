@@ -11,9 +11,9 @@ Welcome to the TheOutdoors wiki!
 ## 2. User History Page
  ### Methods:
  * Logged in User can view places they have visited (GET).
- * Logged in User can add place
+ * Logged in User can add place to their history page
  * Logged in User can Delete a visited place if they desire (DELETE).
-    > User can delete a place from the list of places they have visitd.
+    > User can delete a place from the list of places they have visited.
 
 ## 3. Reviews:
  * Logged in or Logged out User can view the reivew on places (GET).
@@ -22,16 +22,14 @@ Welcome to the TheOutdoors wiki!
 
 ## 4. User WishList
 ### Methods: GET, POST, DELETE, PUT
- * Logged In Users can create more than one WishList (POST).
-    > User 1 creates wishList for places where they want to hike.
+ * Logged In User can view their WishList (GET).
+ * Logged In Users can add places to a WishList (POST).
+    > User 1 has a wishList and adds places they want to visit.
 
-    > User 1 creates another wishList for museums they wish to visit.
- * Logged In User can Delete their WishLists (DELETE).
- * Logged In User can add places to their WishList, updateting the WishList (PUT).
+ * Logged In User have the option to update the status of the places they added to their WishList (PUT).
+   > either User can change their status from no-status to emoji-status (OR written status).
+
  * Logged In User can Delete places from their WishList (DELETE).
-    > User created WishList1 and added two places in WhishList1, Place A and Place B.
-
-    > User later deletes Place B from WishList1, and WishList1 now only has Place A.
 
 ## 5. Store/Cart
 ### Methods: Full CRUD
@@ -40,23 +38,22 @@ Welcome to the TheOutdoors wiki!
 
  * Each Place Detail page will have ticket pricing 
      and User can add Tickets to their cart.
- * User can update the items in the cart.
- * User can remove the items in the cart.
+ * User can view their cart (GET).
+ * User can add items to their cart (POST).
+ * User can update (quantity) the items in the cart (PUT).
+ * User can remove items in the cart (DELETE).
 
 ## 6. User Page
 ### Methods: 
  * A User page has details about the User.
    > the outdoor activities they are intrested in.
- 
  * Logged In User can view their User page.
    > Biography tab
- * Logged In User can Update their Bio Page.
+     > Users can add a paragraph about themselves, detailing how they spend their free time.
  * Logged In User can have list of activities
-   > Activities Tab
- * Logged In User can view places they have visited
-   > Visited places Tab
+   > Activities Tab 
  * Logged In User will get suggestion based on their activities
-   > On the User page
+   > On the User page Users will get suggestions based on the activities they have provided.
 
 ## APIs
  * Location
