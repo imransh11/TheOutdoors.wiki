@@ -50,3 +50,6 @@ Welcome to the TheOutdoors wiki!
  * Logged In User can view their Bio page.
  * Logged In User can Update their Bio Page.
  * Logged In User can have list of activities
+## 7. APIs
+ * Location
+ * weather
