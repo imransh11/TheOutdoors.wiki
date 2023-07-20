@@ -11,14 +11,16 @@ Welcome to the TheOutdoors wiki!
 ## 2. User History Page
  ### Methods:
  * Logged in User can view places they have visited (GET).
+ * Logged in User can add place
  * Logged in User can Delete a visited place if they desire (DELETE).
-    > User can delete a place from the list of places they have visitd .
-### Reviews:
+    > User can delete a place from the list of places they have visitd.
+
+## 3. Reviews:
  * Logged in or Logged out User can view the reivew on places (GET).
  * Logged in User can leave a Review on the places they have visited in the history page (POST).
  * Logged in User can also Delete reviews they have left on visited places (Delete).
 
-## 3. User WishList
+## 4. User WishList
 ### Methods: GET, POST, DELETE, PUT
  * Logged In Users can create more than one WishList (POST).
     > User 1 creates wishList for places where they want to hike.
@@ -31,7 +33,7 @@ Welcome to the TheOutdoors wiki!
 
     > User later deletes Place B from WishList1, and WishList1 now only has Place A.
 
-## 4. Store/Cart
+## 5. Store/Cart
 ### Methods: Full CRUD
  * Logged In or Logged out User can view the Store.
    > Website will have its own store for shirts, hoodies, hats, and more.
@@ -41,12 +43,12 @@ Welcome to the TheOutdoors wiki!
  * User can update the items in the cart.
  * User can remove the items in the cart.
 
-## 5. User Biography
+## 6. User Page
 ### Methods: 
- * A Biograpy page is a detail page about the User
+ * A User page has details about the User.
    > the outdoor activities they are intrested in.
  
- * Logged In User can view their Bio page.
+ * Logged In User can view their User page.
    > Biography tab
  * Logged In User can Update their Bio Page.
  * Logged In User can have list of activities
@@ -56,6 +58,6 @@ Welcome to the TheOutdoors wiki!
  * Logged In User will get suggestion based on their activities
    > On the User page
 
-## 6. APIs
+## APIs
  * Location
  * weather
