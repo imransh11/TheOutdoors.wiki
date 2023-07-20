@@ -4,7 +4,7 @@ Welcome to the TheOutdoors wiki!
 
 ## 1. Selecting an Activity
  ### Methods: GET
- * Logged in or Logged out Users can search for places.
+ * Logged in or Logged out Users can search for places based on activity.
  * Logged in or Logged out User can see details for places.
 
 ## 2. User History Page
@@ -12,27 +12,24 @@ Welcome to the TheOutdoors wiki!
  * Logged in User can view places they have visited (GET).
  * Logged in User can Delete a visited place if they desire (DELETE).
     > User can delete a place from the list of places they have visitd .
-
-## 3. User History Page
-### Methods: GET, POST, DELETE
  * Logged in or Logged out User can view the reivew on places (GET).
  * Logged in User can leave a Review on the places they have visited in the history page (POST).
  * Logged in User can also Delete reviews they have left on visited places (Delete).
 
-## 4. User WishList
+## 3. User WishList
 ### Methods: GET, POST, DELETE, PUT
  * Logged In Users can create more than one WishList (POST).
     > User 1 creates wishList for places where they want to hike.
 
     > User 1 creates another wishList for museums they wish to visit.
  * Logged In User can Delete their WishLists (DELETE).
- * Logged In User can add places to their WishList (? PUT? -not sure).
+ * Logged In User can add places to their WishList, updateting the WishList (PUT).
  * Logged In User can Delete places from their WishList (DELETE).
     > User created WishList1 and added two places in WhishList1, Place A and Place B.
 
     > User later deletes Place B from WishList1, and WishList1 now only has Place A.
 
-## 5. Store/Cart
+## 4. Store/Cart
 ### Methods: 
  * Logged In or Logged out User can view the Store.
    > Website will have its own store for shirts, hoodies, hats, and more.
@@ -41,7 +38,7 @@ Welcome to the TheOutdoors wiki!
    > A hiking place does not require purchasing a ticket but a museum require purchasing a ticket,
    > from museum detail page user can add tickets to their cart.
 
-## 6. User Biography
+## 5. User Biography
 ### Methods: 
  * A Biograpy page is a detail page about the User
    > the outdoor activities they are intrested in.
@@ -49,6 +46,6 @@ Welcome to the TheOutdoors wiki!
  * Logged In User can view their Bio page.
  * Logged In User can Update their Bio Page.
  * Logged In User can have list of activities
-## 7. APIs
+## 6. APIs
  * Location
  * weather
