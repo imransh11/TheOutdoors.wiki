@@ -6,12 +6,14 @@ Welcome to the TheOutdoors wiki!
  ### Methods: GET
  * Logged in or Logged out Users can search for places based on activity.
  * Logged in or Logged out User can see details for places.
+ * Add bunch of places through seed data associated to an activity
 
 ## 2. User History Page
  ### Methods:
  * Logged in User can view places they have visited (GET).
  * Logged in User can Delete a visited place if they desire (DELETE).
     > User can delete a place from the list of places they have visitd .
+### Reviews:
  * Logged in or Logged out User can view the reivew on places (GET).
  * Logged in User can leave a Review on the places they have visited in the history page (POST).
  * Logged in User can also Delete reviews they have left on visited places (Delete).
@@ -30,13 +32,14 @@ Welcome to the TheOutdoors wiki!
     > User later deletes Place B from WishList1, and WishList1 now only has Place A.
 
 ## 4. Store/Cart
-### Methods: 
+### Methods: Full CRUD
  * Logged In or Logged out User can view the Store.
    > Website will have its own store for shirts, hoodies, hats, and more.
- * Each Place Detail page will have ticket pricing (for those that require purchasing a ticket) 
+
+ * Each Place Detail page will have ticket pricing 
      and User can add Tickets to their cart.
-   > A hiking place does not require purchasing a ticket but a museum require purchasing a ticket,
-   > from museum detail page user can add tickets to their cart.
+ * User can update the items in the cart.
+ * User can remove the items in the cart.
 
 ## 5. User Biography
 ### Methods: 
@@ -44,8 +47,15 @@ Welcome to the TheOutdoors wiki!
    > the outdoor activities they are intrested in.
  
  * Logged In User can view their Bio page.
+   > Biography tab
  * Logged In User can Update their Bio Page.
  * Logged In User can have list of activities
+   > Activities Tab
+ * Logged In User can view places they have visited
+   > Visited places Tab
+ * Logged In User will get suggestion based on their activities
+   > On the User page
+
 ## 6. APIs
  * Location
  * weather
