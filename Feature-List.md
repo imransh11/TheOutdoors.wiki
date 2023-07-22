@@ -20,7 +20,7 @@ Welcome to the TheOutdoors wiki!
  * Logged in User can leave a Review on the places they have visited in the history page (POST).
  * Logged in User can also Delete reviews they have left on visited places (Delete).
 
-## 4. User WishList
+## 4. Places I want to visit
 ### Methods: GET, POST, DELETE, PUT
  * Logged In User can view their WishList (GET).
  * Logged In Users can add places to a WishList (POST).
