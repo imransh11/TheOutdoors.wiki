@@ -43,8 +43,8 @@ Welcome to the TheOutdoors wiki!
  * User can update (quantity) the items in the cart (PUT).
  * User can remove items in the cart (DELETE).
 
-## 6. User Page
-### Methods: 
+## Possible extras
+### Adding a User Page 
  * A User page has details about the User.
    > the outdoor activities they are intrested in.
  * Logged In User can view their User page.
@@ -54,6 +54,8 @@ Welcome to the TheOutdoors wiki!
    > Activities Tab 
  * Logged In User will get suggestion based on their activities
    > On the User page Users will get suggestions based on the activities they have provided.
+### Adding a Chat feature
+ * Live Chat feature between user and managment
 
 ## APIs
  * Location
