@@ -42,6 +42,8 @@ Welcome to the TheOutdoors wiki!
  * User can add items to their cart (POST).
  * User can update (quantity) the items in the cart (PUT).
  * User can remove items in the cart (DELETE).
+ * User can view their Purchase history.
+ * User can delete from their purchase history.
 
 ## Possible extras
 ### Adding a User Page 
