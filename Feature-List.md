@@ -34,7 +34,7 @@ Welcome to the TheOutdoors wiki!
 ## 5. Store/Cart
 ### Methods: Full CRUD
  * Logged In or Logged out User can view the Store.
-   > Website will have its own store for shirts, hoodies, hats, and more.
+   > Website will have shirts, hoodies, hats, and more, associated with each place.
 
  * Each Place Detail page will have ticket pricing 
      and User can add Tickets to their cart.
